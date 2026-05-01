@@ -1,0 +1,16 @@
+A:\Users\artur\source\repos\AlgorithmsLaba1\AlgorithmsLaba1\bin\Debug\net5.0\AlgorithmsLaba1.exe
+A:\Users\artur\source\repos\AlgorithmsLaba1\AlgorithmsLaba1\bin\Debug\net5.0\AlgorithmsLaba1.deps.json
+A:\Users\artur\source\repos\AlgorithmsLaba1\AlgorithmsLaba1\bin\Debug\net5.0\AlgorithmsLaba1.runtimeconfig.json
+A:\Users\artur\source\repos\AlgorithmsLaba1\AlgorithmsLaba1\bin\Debug\net5.0\AlgorithmsLaba1.runtimeconfig.dev.json
+A:\Users\artur\source\repos\AlgorithmsLaba1\AlgorithmsLaba1\bin\Debug\net5.0\AlgorithmsLaba1.dll
+A:\Users\artur\source\repos\AlgorithmsLaba1\AlgorithmsLaba1\bin\Debug\net5.0\ref\AlgorithmsLaba1.dll
+A:\Users\artur\source\repos\AlgorithmsLaba1\AlgorithmsLaba1\bin\Debug\net5.0\AlgorithmsLaba1.pdb
+A:\Users\artur\source\repos\AlgorithmsLaba1\AlgorithmsLaba1\obj\Debug\net5.0\AlgorithmsLaba1.csproj.AssemblyReference.cache
+A:\Users\artur\source\repos\AlgorithmsLaba1\AlgorithmsLaba1\obj\Debug\net5.0\AlgorithmsLaba1.GeneratedMSBuildEditorConfig.editorconfig
+A:\Users\artur\source\repos\AlgorithmsLaba1\AlgorithmsLaba1\obj\Debug\net5.0\AlgorithmsLaba1.AssemblyInfoInputs.cache
+A:\Users\artur\source\repos\AlgorithmsLaba1\AlgorithmsLaba1\obj\Debug\net5.0\AlgorithmsLaba1.AssemblyInfo.cs
+A:\Users\artur\source\repos\AlgorithmsLaba1\AlgorithmsLaba1\obj\Debug\net5.0\AlgorithmsLaba1.csproj.CoreCompileInputs.cache
+A:\Users\artur\source\repos\AlgorithmsLaba1\AlgorithmsLaba1\obj\Debug\net5.0\AlgorithmsLaba1.dll
+A:\Users\artur\source\repos\AlgorithmsLaba1\AlgorithmsLaba1\obj\Debug\net5.0\ref\AlgorithmsLaba1.dll
+A:\Users\artur\source\repos\AlgorithmsLaba1\AlgorithmsLaba1\obj\Debug\net5.0\AlgorithmsLaba1.pdb
+A:\Users\artur\source\repos\AlgorithmsLaba1\AlgorithmsLaba1\obj\Debug\net5.0\AlgorithmsLaba1.genruntimeconfig.cache

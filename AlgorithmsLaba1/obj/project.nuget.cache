@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "eHMfgjea35bggLPQ9jYvvrqzb3jsTj1Fh62Yg7JjbZgscRxdgO9qX0YkCL16TLKgTfiMbNTOQaMQX8077d+e4w==",
+  "success": true,
+  "projectFilePath": "A:\\Users\\artur\\source\\repos\\AlgorithmsLaba1\\AlgorithmsLaba1\\AlgorithmsLaba1.csproj",
+  "expectedPackageFiles": [
+    "A:\\Users\\artur\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\5.0.17\\microsoft.netcore.app.host.win-x64.5.0.17.nupkg.sha512"
+  ],
+  "logs": []
+}

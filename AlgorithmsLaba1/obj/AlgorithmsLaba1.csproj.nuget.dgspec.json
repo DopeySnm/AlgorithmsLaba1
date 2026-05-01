@@ -1,0 +1,74 @@
+{
+  "format": 1,
+  "restore": {
+    "A:\\Users\\artur\\source\\repos\\AlgorithmsLaba1\\AlgorithmsLaba1\\AlgorithmsLaba1.csproj": {}
+  },
+  "projects": {
+    "A:\\Users\\artur\\source\\repos\\AlgorithmsLaba1\\AlgorithmsLaba1\\AlgorithmsLaba1.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "A:\\Users\\artur\\source\\repos\\AlgorithmsLaba1\\AlgorithmsLaba1\\AlgorithmsLaba1.csproj",
+        "projectName": "AlgorithmsLaba1",
+        "projectPath": "A:\\Users\\artur\\source\\repos\\AlgorithmsLaba1\\AlgorithmsLaba1\\AlgorithmsLaba1.csproj",
+        "packagesPath": "A:\\Users\\artur\\.nuget\\packages\\",
+        "outputPath": "A:\\Users\\artur\\source\\repos\\AlgorithmsLaba1\\AlgorithmsLaba1\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "A:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "A:\\Users\\artur\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "A:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "A:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net5.0"
+        ],
+        "sources": {
+          "A:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "A:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net5.0": {
+            "targetAlias": "net5.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net5.0": {
+          "targetAlias": "net5.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.NETCore.App.Host.win-x64",
+              "version": "[5.0.17, 5.0.17]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "A:\\Program Files\\dotnet\\sdk\\6.0.402\\RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
